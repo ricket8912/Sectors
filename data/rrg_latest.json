@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-14T10:41:05+00:00",
-  "week_ending": "2026-12-11",
+  "generated_utc": "2026-12-21T01:59:48+00:00",
+  "week_ending": "2026-12-18",
   "price_source": "Yahoo Finance",
   "benchmark": "SPY",
   "settings_weeks": {
@@ -13,32 +13,30 @@
     {
       "ticker": "XLK",
       "name": "Technology",
-      "price": 156.07,
-      "tail_change_pct": -5.26,
-      "rs_ratio": 98.41,
-      "rs_momentum": 97.07,
+      "price": 168.27,
+      "tail_change_pct": -1.18,
+      "rs_ratio": 98.63,
+      "rs_momentum": 97.77,
       "quadrant": "Lagging",
-      "heading_deg": 163,
-      "heading_arrow": "\u2190",
-      "speed": 0.48,
-      "distance": 3.33,
-      "next_crossing": null,
+      "heading_deg": 103,
+      "heading_arrow": "\u2191",
+      "speed": 0.73,
+      "distance": 2.62,
+      "next_crossing": {
+        "weeks": 4.9,
+        "to": "Improving"
+      },
       "outlook": {
         "setup": "Lagging, momentum rising",
-        "hit_rate": 0.522,
-        "own_weeks": 30,
-        "own_rate": 0.5,
-        "own_avg_next_week_pct": -0.05,
+        "hit_rate": 0.554,
+        "own_weeks": 29,
+        "own_rate": 0.552,
+        "own_avg_next_week_pct": 0.46,
         "all_sectors_rate": 0.556,
-        "all_sectors_weeks": 518,
-        "sector_base_rate": 0.582
+        "all_sectors_weeks": 516,
+        "sector_base_rate": 0.586
       },
       "tail": [
-        {
-          "week": "2026-11-06",
-          "rs_ratio": 102.6,
-          "rs_momentum": 97.91
-        },
         {
           "week": "2026-11-13",
           "rs_ratio": 101.61,
@@ -63,38 +61,41 @@
           "week": "2026-12-11",
           "rs_ratio": 98.41,
           "rs_momentum": 97.07
+        },
+        {
+          "week": "2026-12-18",
+          "rs_ratio": 98.63,
+          "rs_momentum": 97.77
         }
       ]
     },
     {
       "ticker": "XLV",
       "name": "Health Care",
-      "price": 179.46,
-      "tail_change_pct": -2.89,
-      "rs_ratio": 107.47,
-      "rs_momentum": 102.37,
+      "price": 178.04,
+      "tail_change_pct": -5.72,
+      "rs_ratio": 106.97,
+      "rs_momentum": 101.54,
       "quadrant": "Leading",
-      "heading_deg": 316,
-      "heading_arrow": "\u2198",
-      "speed": 0.4,
-      "distance": 7.83,
-      "next_crossing": null,
+      "heading_deg": 256,
+      "heading_arrow": "\u2193",
+      "speed": 0.96,
+      "distance": 7.14,
+      "next_crossing": {
+        "weeks": 2.7,
+        "to": "Weakening"
+      },
       "outlook": {
         "setup": "Leading, momentum falling",
-        "hit_rate": 0.568,
-        "own_weeks": 21,
-        "own_rate": 0.571,
-        "own_avg_next_week_pct": 0.33,
-        "all_sectors_rate": 0.564,
-        "all_sectors_weeks": 273,
+        "hit_rate": 0.565,
+        "own_weeks": 23,
+        "own_rate": 0.565,
+        "own_avg_next_week_pct": 0.32,
+        "all_sectors_rate": 0.565,
+        "all_sectors_weeks": 276,
         "sector_base_rate": 0.573
       },
       "tail": [
-        {
-          "week": "2026-11-06",
-          "rs_ratio": 104.56,
-          "rs_momentum": 102.8
-        },
         {
           "week": "2026-11-13",
           "rs_ratio": 105.42,
@@ -119,41 +120,41 @@
           "week": "2026-12-11",
           "rs_ratio": 107.47,
           "rs_momentum": 102.37
+        },
+        {
+          "week": "2026-12-18",
+          "rs_ratio": 106.97,
+          "rs_momentum": 101.54
         }
       ]
     },
     {
       "ticker": "XLF",
       "name": "Financials",
-      "price": 54.31,
-      "tail_change_pct": -4.99,
-      "rs_ratio": 101.56,
-      "rs_momentum": 101.41,
+      "price": 54.91,
+      "tail_change_pct": -6.42,
+      "rs_ratio": 101.27,
+      "rs_momentum": 100.92,
       "quadrant": "Leading",
-      "heading_deg": 300,
-      "heading_arrow": "\u2198",
-      "speed": 0.27,
-      "distance": 2.1,
+      "heading_deg": 253,
+      "heading_arrow": "\u2193",
+      "speed": 0.57,
+      "distance": 1.57,
       "next_crossing": {
-        "weeks": 6.3,
+        "weeks": 2.4,
         "to": "Weakening"
       },
       "outlook": {
         "setup": "Leading, momentum falling",
-        "hit_rate": 0.579,
-        "own_weeks": 34,
-        "own_rate": 0.588,
-        "own_avg_next_week_pct": 0.65,
-        "all_sectors_rate": 0.564,
-        "all_sectors_weeks": 273,
-        "sector_base_rate": 0.605
+        "hit_rate": 0.587,
+        "own_weeks": 35,
+        "own_rate": 0.6,
+        "own_avg_next_week_pct": 0.53,
+        "all_sectors_rate": 0.565,
+        "all_sectors_weeks": 276,
+        "sector_base_rate": 0.609
       },
       "tail": [
-        {
-          "week": "2026-11-06",
-          "rs_ratio": 99.31,
-          "rs_momentum": 100.96
-        },
         {
           "week": "2026-11-13",
           "rs_ratio": 100.02,
@@ -178,38 +179,41 @@
           "week": "2026-12-11",
           "rs_ratio": 101.56,
           "rs_momentum": 101.41
+        },
+        {
+          "week": "2026-12-18",
+          "rs_ratio": 101.27,
+          "rs_momentum": 100.92
         }
       ]
     },
     {
       "ticker": "XLE",
       "name": "Energy",
-      "price": 58.82,
-      "tail_change_pct": -4.54,
-      "rs_ratio": 105.11,
-      "rs_momentum": 99.45,
+      "price": 60.05,
+      "tail_change_pct": -7.56,
+      "rs_ratio": 104.34,
+      "rs_momentum": 98.96,
       "quadrant": "Weakening",
-      "heading_deg": 219,
+      "heading_deg": 215,
       "heading_arrow": "\u2199",
-      "speed": 0.88,
-      "distance": 5.14,
-      "next_crossing": null,
+      "speed": 0.92,
+      "distance": 4.46,
+      "next_crossing": {
+        "weeks": 5.9,
+        "to": "Lagging"
+      },
       "outlook": {
         "setup": "Weakening, momentum falling",
-        "hit_rate": 0.638,
-        "own_weeks": 25,
-        "own_rate": 0.72,
-        "own_avg_next_week_pct": 0.68,
-        "all_sectors_rate": 0.535,
+        "hit_rate": 0.648,
+        "own_weeks": 26,
+        "own_rate": 0.731,
+        "own_avg_next_week_pct": 1.17,
+        "all_sectors_rate": 0.54,
         "all_sectors_weeks": 215,
         "sector_base_rate": 0.623
       },
       "tail": [
-        {
-          "week": "2026-11-06",
-          "rs_ratio": 106.85,
-          "rs_momentum": 101.4
-        },
         {
           "week": "2026-11-13",
           "rs_ratio": 106.58,
@@ -234,38 +238,38 @@
           "week": "2026-12-11",
           "rs_ratio": 105.11,
           "rs_momentum": 99.45
+        },
+        {
+          "week": "2026-12-18",
+          "rs_ratio": 104.34,
+          "rs_momentum": 98.96
         }
       ]
     },
     {
       "ticker": "XLY",
       "name": "Consumer Discretionary",
-      "price": 115.27,
-      "tail_change_pct": -1.96,
-      "rs_ratio": 100.1,
-      "rs_momentum": 102.87,
+      "price": 117.67,
+      "tail_change_pct": -1.93,
+      "rs_ratio": 100.3,
+      "rs_momentum": 102.51,
       "quadrant": "Leading",
-      "heading_deg": 359,
-      "heading_arrow": "\u2192",
-      "speed": 0.52,
-      "distance": 2.88,
+      "heading_deg": 324,
+      "heading_arrow": "\u2198",
+      "speed": 0.42,
+      "distance": 2.53,
       "next_crossing": null,
       "outlook": {
         "setup": "Leading, momentum falling",
-        "hit_rate": 0.531,
-        "own_weeks": 22,
-        "own_rate": 0.5,
-        "own_avg_next_week_pct": -0.5,
-        "all_sectors_rate": 0.564,
-        "all_sectors_weeks": 273,
-        "sector_base_rate": 0.555
+        "hit_rate": 0.542,
+        "own_weeks": 23,
+        "own_rate": 0.522,
+        "own_avg_next_week_pct": -0.38,
+        "all_sectors_rate": 0.565,
+        "all_sectors_weeks": 276,
+        "sector_base_rate": 0.559
       },
       "tail": [
-        {
-          "week": "2026-11-06",
-          "rs_ratio": 95.88,
-          "rs_momentum": 101.51
-        },
         {
           "week": "2026-11-13",
           "rs_ratio": 96.77,
@@ -290,38 +294,41 @@
           "week": "2026-12-11",
           "rs_ratio": 100.1,
           "rs_momentum": 102.87
+        },
+        {
+          "week": "2026-12-18",
+          "rs_ratio": 100.3,
+          "rs_momentum": 102.51
         }
       ]
     },
     {
       "ticker": "XLP",
       "name": "Consumer Staples",
-      "price": 89.28,
-      "tail_change_pct": -0.89,
-      "rs_ratio": 104.13,
-      "rs_momentum": 103.27,
+      "price": 89.14,
+      "tail_change_pct": -3.48,
+      "rs_ratio": 103.9,
+      "rs_momentum": 102.48,
       "quadrant": "Leading",
-      "heading_deg": 333,
-      "heading_arrow": "\u2198",
-      "speed": 0.54,
-      "distance": 5.27,
-      "next_crossing": null,
+      "heading_deg": 279,
+      "heading_arrow": "\u2193",
+      "speed": 0.82,
+      "distance": 4.62,
+      "next_crossing": {
+        "weeks": 4.3,
+        "to": "Weakening"
+      },
       "outlook": {
         "setup": "Leading, momentum falling",
-        "hit_rate": 0.551,
-        "own_weeks": 15,
-        "own_rate": 0.533,
-        "own_avg_next_week_pct": -0.47,
-        "all_sectors_rate": 0.564,
-        "all_sectors_weeks": 273,
+        "hit_rate": 0.538,
+        "own_weeks": 14,
+        "own_rate": 0.5,
+        "own_avg_next_week_pct": -0.43,
+        "all_sectors_rate": 0.565,
+        "all_sectors_weeks": 276,
         "sector_base_rate": 0.591
       },
       "tail": [
-        {
-          "week": "2026-11-06",
-          "rs_ratio": 99.42,
-          "rs_momentum": 102.5
-        },
         {
           "week": "2026-11-13",
           "rs_ratio": 100.41,
@@ -346,41 +353,41 @@
           "week": "2026-12-11",
           "rs_ratio": 104.13,
           "rs_momentum": 103.27
+        },
+        {
+          "week": "2026-12-18",
+          "rs_ratio": 103.9,
+          "rs_momentum": 102.48
         }
       ]
     },
     {
       "ticker": "XLI",
       "name": "Industrials",
-      "price": 163.53,
-      "tail_change_pct": 0.53,
-      "rs_ratio": 98.15,
-      "rs_momentum": 100.97,
+      "price": 165.98,
+      "tail_change_pct": -1.66,
+      "rs_ratio": 98.25,
+      "rs_momentum": 100.88,
       "quadrant": "Improving",
-      "heading_deg": 35,
-      "heading_arrow": "\u2197",
-      "speed": 0.5,
-      "distance": 2.09,
+      "heading_deg": 15,
+      "heading_arrow": "\u2192",
+      "speed": 0.14,
+      "distance": 1.96,
       "next_crossing": {
-        "weeks": 3.2,
+        "weeks": 6.5,
         "to": "Leading"
       },
       "outlook": {
-        "setup": "Improving, momentum rising",
-        "hit_rate": 0.662,
-        "own_weeks": 34,
-        "own_rate": 0.706,
-        "own_avg_next_week_pct": 0.46,
-        "all_sectors_rate": 0.586,
-        "all_sectors_weeks": 370,
-        "sector_base_rate": 0.582
+        "setup": "Improving, momentum falling",
+        "hit_rate": 0.625,
+        "own_weeks": 5,
+        "own_rate": 0.8,
+        "own_avg_next_week_pct": 0.2,
+        "all_sectors_rate": 0.582,
+        "all_sectors_weeks": 196,
+        "sector_base_rate": 0.586
       },
       "tail": [
-        {
-          "week": "2026-11-06",
-          "rs_ratio": 95.99,
-          "rs_momentum": 98.98
-        },
         {
           "week": "2026-11-13",
           "rs_ratio": 96.23,
@@ -405,38 +412,41 @@
           "week": "2026-12-11",
           "rs_ratio": 98.15,
           "rs_momentum": 100.97
+        },
+        {
+          "week": "2026-12-18",
+          "rs_ratio": 98.25,
+          "rs_momentum": 100.88
         }
       ]
     },
     {
       "ticker": "XLB",
       "name": "Materials",
-      "price": 49.86,
-      "tail_change_pct": -4.02,
-      "rs_ratio": 100.81,
-      "rs_momentum": 101.7,
+      "price": 48.96,
+      "tail_change_pct": -6.26,
+      "rs_ratio": 100.27,
+      "rs_momentum": 100.94,
       "quadrant": "Leading",
-      "heading_deg": 2,
-      "heading_arrow": "\u2192",
-      "speed": 0.27,
-      "distance": 1.88,
-      "next_crossing": null,
+      "heading_deg": 250,
+      "heading_arrow": "\u2193",
+      "speed": 0.94,
+      "distance": 0.97,
+      "next_crossing": {
+        "weeks": 1.5,
+        "to": "Improving"
+      },
       "outlook": {
         "setup": "Leading, momentum falling",
-        "hit_rate": 0.508,
-        "own_weeks": 16,
-        "own_rate": 0.438,
-        "own_avg_next_week_pct": -0.17,
-        "all_sectors_rate": 0.564,
-        "all_sectors_weeks": 273,
+        "hit_rate": 0.495,
+        "own_weeks": 17,
+        "own_rate": 0.412,
+        "own_avg_next_week_pct": -0.26,
+        "all_sectors_rate": 0.565,
+        "all_sectors_weeks": 276,
         "sector_base_rate": 0.523
       },
       "tail": [
-        {
-          "week": "2026-11-06",
-          "rs_ratio": 98.45,
-          "rs_momentum": 101.05
-        },
         {
           "week": "2026-11-13",
           "rs_ratio": 98.84,
@@ -461,41 +471,41 @@
           "week": "2026-12-11",
           "rs_ratio": 100.81,
           "rs_momentum": 101.7
+        },
+        {
+          "week": "2026-12-18",
+          "rs_ratio": 100.27,
+          "rs_momentum": 100.94
         }
       ]
     },
     {
       "ticker": "XLU",
       "name": "Utilities",
-      "price": 41.81,
-      "tail_change_pct": -3.06,
-      "rs_ratio": 98.83,
-      "rs_momentum": 102.66,
+      "price": 42.97,
+      "tail_change_pct": -2.43,
+      "rs_ratio": 98.95,
+      "rs_momentum": 102.26,
       "quadrant": "Improving",
-      "heading_deg": 350,
-      "heading_arrow": "\u2192",
-      "speed": 0.43,
-      "distance": 2.9,
+      "heading_deg": 297,
+      "heading_arrow": "\u2198",
+      "speed": 0.41,
+      "distance": 2.5,
       "next_crossing": {
-        "weeks": 2.2,
+        "weeks": 5.7,
         "to": "Leading"
       },
       "outlook": {
         "setup": "Improving, momentum falling",
-        "hit_rate": 0.545,
-        "own_weeks": 14,
-        "own_rate": 0.5,
-        "own_avg_next_week_pct": -0.09,
-        "all_sectors_rate": 0.576,
-        "all_sectors_weeks": 198,
-        "sector_base_rate": 0.555
+        "hit_rate": 0.561,
+        "own_weeks": 15,
+        "own_rate": 0.533,
+        "own_avg_next_week_pct": 0.1,
+        "all_sectors_rate": 0.582,
+        "all_sectors_weeks": 196,
+        "sector_base_rate": 0.559
       },
       "tail": [
-        {
-          "week": "2026-11-06",
-          "rs_ratio": 94.79,
-          "rs_momentum": 101.36
-        },
         {
           "week": "2026-11-13",
           "rs_ratio": 95.58,
@@ -520,38 +530,38 @@
           "week": "2026-12-11",
           "rs_ratio": 98.83,
           "rs_momentum": 102.66
+        },
+        {
+          "week": "2026-12-18",
+          "rs_ratio": 98.95,
+          "rs_momentum": 102.26
         }
       ]
     },
     {
       "ticker": "XLRE",
       "name": "Real Estate",
-      "price": 43.57,
-      "tail_change_pct": -0.98,
-      "rs_ratio": 100.5,
-      "rs_momentum": 102.4,
+      "price": 44.3,
+      "tail_change_pct": -0.16,
+      "rs_ratio": 100.77,
+      "rs_momentum": 102.18,
       "quadrant": "Leading",
-      "heading_deg": 11,
+      "heading_deg": 355,
       "heading_arrow": "\u2192",
-      "speed": 0.68,
-      "distance": 2.45,
+      "speed": 0.35,
+      "distance": 2.32,
       "next_crossing": null,
       "outlook": {
-        "setup": "Leading, momentum rising",
-        "hit_rate": 0.561,
-        "own_weeks": 4,
-        "own_rate": 0.5,
-        "own_avg_next_week_pct": 0.64,
-        "all_sectors_rate": 0.573,
-        "all_sectors_weeks": 234,
-        "sector_base_rate": 0.527
+        "setup": "Leading, momentum falling",
+        "hit_rate": 0.51,
+        "own_weeks": 12,
+        "own_rate": 0.417,
+        "own_avg_next_week_pct": 0.29,
+        "all_sectors_rate": 0.565,
+        "all_sectors_weeks": 276,
+        "sector_base_rate": 0.532
       },
       "tail": [
-        {
-          "week": "2026-11-06",
-          "rs_ratio": 96.72,
-          "rs_momentum": 100.75
-        },
         {
           "week": "2026-11-13",
           "rs_ratio": 97.37,
@@ -576,41 +586,41 @@
           "week": "2026-12-11",
           "rs_ratio": 100.5,
           "rs_momentum": 102.4
+        },
+        {
+          "week": "2026-12-18",
+          "rs_ratio": 100.77,
+          "rs_momentum": 102.18
         }
       ]
     },
     {
       "ticker": "XLC",
       "name": "Communication Services",
-      "price": 110.98,
-      "tail_change_pct": 5.91,
-      "rs_ratio": 97.45,
-      "rs_momentum": 102.32,
+      "price": 113.99,
+      "tail_change_pct": 4.88,
+      "rs_ratio": 98.4,
+      "rs_momentum": 102.7,
       "quadrant": "Improving",
-      "heading_deg": 32,
+      "heading_deg": 29,
       "heading_arrow": "\u2197",
-      "speed": 1.59,
-      "distance": 3.45,
+      "speed": 1.03,
+      "distance": 3.14,
       "next_crossing": {
-        "weeks": 2.6,
+        "weeks": 1.4,
         "to": "Leading"
       },
       "outlook": {
         "setup": "Improving, momentum rising",
-        "hit_rate": 0.631,
-        "own_weeks": 16,
-        "own_rate": 0.688,
-        "own_avg_next_week_pct": 1.03,
-        "all_sectors_rate": 0.586,
-        "all_sectors_weeks": 370,
-        "sector_base_rate": 0.591
+        "hit_rate": 0.641,
+        "own_weeks": 17,
+        "own_rate": 0.706,
+        "own_avg_next_week_pct": 1.13,
+        "all_sectors_rate": 0.585,
+        "all_sectors_weeks": 369,
+        "sector_base_rate": 0.595
       },
       "tail": [
-        {
-          "week": "2026-11-06",
-          "rs_ratio": 93.83,
-          "rs_momentum": 99.78
-        },
         {
           "week": "2026-11-13",
           "rs_ratio": 94.31,
@@ -635,59 +645,64 @@
           "week": "2026-12-11",
           "rs_ratio": 97.45,
           "rs_momentum": 102.32
+        },
+        {
+          "week": "2026-12-18",
+          "rs_ratio": 98.4,
+          "rs_momentum": 102.7
         }
       ]
     }
   ],
   "outlook": {
     "top3": [
-      "XLI",
       "XLE",
-      "XLC"
+      "XLC",
+      "XLI"
     ],
-    "base_rate": 0.573,
-    "history_from": "2022-09-23",
+    "base_rate": 0.576,
+    "history_from": "2022-09-30",
     "history_sector_weeks": 2420,
     "setups": {
       "Improving, momentum falling": {
-        "rate": 0.576,
-        "weeks": 198,
-        "avg_next_week_pct": 0.1
+        "rate": 0.582,
+        "weeks": 196,
+        "avg_next_week_pct": 0.14
       },
       "Improving, momentum rising": {
-        "rate": 0.586,
-        "weeks": 370,
-        "avg_next_week_pct": 0.27
+        "rate": 0.585,
+        "weeks": 369,
+        "avg_next_week_pct": 0.26
       },
       "Lagging, momentum falling": {
-        "rate": 0.603,
-        "weeks": 499,
-        "avg_next_week_pct": 0.47
+        "rate": 0.61,
+        "weeks": 498,
+        "avg_next_week_pct": 0.5
       },
       "Lagging, momentum rising": {
         "rate": 0.556,
-        "weeks": 518,
-        "avg_next_week_pct": 0.3
+        "weeks": 516,
+        "avg_next_week_pct": 0.32
       },
       "Leading, momentum falling": {
-        "rate": 0.564,
-        "weeks": 273,
-        "avg_next_week_pct": 0.26
+        "rate": 0.565,
+        "weeks": 276,
+        "avg_next_week_pct": 0.29
       },
       "Leading, momentum rising": {
-        "rate": 0.573,
-        "weeks": 234,
-        "avg_next_week_pct": 0.24
+        "rate": 0.572,
+        "weeks": 236,
+        "avg_next_week_pct": 0.27
       },
       "Weakening, momentum falling": {
-        "rate": 0.535,
+        "rate": 0.54,
         "weeks": 215,
-        "avg_next_week_pct": 0.12
+        "avg_next_week_pct": 0.2
       },
       "Weakening, momentum rising": {
-        "rate": 0.566,
-        "weeks": 113,
-        "avg_next_week_pct": 0.23
+        "rate": 0.579,
+        "weeks": 114,
+        "avg_next_week_pct": 0.16
       }
     },
     "method": "Share of past weeks a sector rose, when it was in the same quadrant with momentum moving the same way; blends the sector's own history with all sectors' (20-week weight). Historical base rate, not a forecast."
